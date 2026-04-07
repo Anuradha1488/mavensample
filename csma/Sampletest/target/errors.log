@@ -1,0 +1,4 @@
+2026-04-07 09:39:06,727 [main           ] WARN  OrderService                   - Order validation failure: order date 2012-03-04 should not be a Sunday
+2026-04-07 09:40:04,536 [main           ] WARN  OrderService                   - Order validation failure: order date 2012-03-04 should not be a Sunday
+2026-04-07 09:40:21,242 [main           ] WARN  OrderService                   - Order validation failure: order date 2012-03-04 should not be a Sunday
+2026-04-07 09:41:01,734 [main           ] WARN  OrderService                   - Order validation failure: order date 2012-03-04 should not be a Sunday
